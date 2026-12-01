@@ -1,4 +1,4 @@
-# Entropy (noqeri-rand)
+# Entropy
 
 **Random number generation.**
 
