@@ -1,6 +1,10 @@
-# noqeri-rand
+# Entropy ()
 
-Part of the Noqeri project ecosystem.
+**Random number generation.**
+
+## Overview
+
+Entropy provides random-number generators and utilities for producing random values and data.
 
 ## License
 
